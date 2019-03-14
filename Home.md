@@ -4,5 +4,5 @@ Paste any link of interest for Tibetan NLP here. It doesn't have to be awesome, 
 
 ## Crowdsourcing annotations
 - [Zombilingo](https://zombilingo.org/)
-- [Phrase Detectives](https://anawiki.essex.ac.uk/phrasedetectives/about.php)
+- [Phrase Detectives](https://anawiki.essex.ac.uk/phrasedetectives/about.php), 60,000 users, 500 regular
 - [Crowd Truth](http://crowdtruth.org/)
