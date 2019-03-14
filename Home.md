@@ -6,3 +6,4 @@ Paste any link of interest for Tibetan NLP here. It doesn't have to be awesome, 
 - [Zombilingo](https://zombilingo.org/)
 - [Phrase Detectives](https://anawiki.essex.ac.uk/phrasedetectives/about.php), 60,000 users, 500 regular
 - [Crowd Truth](http://crowdtruth.org/)
+- [Lingo Boingo](https://lingoboingo.org/)
